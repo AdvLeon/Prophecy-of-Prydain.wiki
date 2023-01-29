@@ -1,9 +1,8 @@
 v1.0
-Celtic Religion
-Dynasty Legacy
+Excalibur
 
 v2.0
-Excalibur
+New religion
 
 v3.0
 Struggle Mechanic
